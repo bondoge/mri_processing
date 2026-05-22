@@ -1,0 +1,3 @@
+TR - 1.57
+number of slices (original scans) - 48 
+reference slice (in ST-correction) - 2 

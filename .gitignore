@@ -1,0 +1,23 @@
+# Ignore MRI binary data and large outputs
+*.nii
+*.nii.gz
+*.img
+*.hdr
+
+# Subject data and processed outputs
+D2_CAM_PARS/Data/
+firstlevel_pmod2_subjects/*/beta_*.nii
+firstlevel_pmod2_subjects/*/con_*.nii
+firstlevel_pmod2_subjects/*/spmT_*.nii
+output_1/
+
+# MATLAB auto files
+*.asv
+
+# OS files
+.DS_Store
+Thumbs.db
+firstlevel_pmod2_subjects/*/mask.nii
+firstlevel_pmod2_subjects/*/RPV.nii
+firstlevel_pmod2_subjects/*/ResMS.nii
+
